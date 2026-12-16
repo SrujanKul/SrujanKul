@@ -1,16 +1,17 @@
-I'm Srujan Kulkarni, a master's student in Automotive Engineering at Clemson University (CU-ICAR), graduating August 2027.
-I build vehicle and powertrain models, and the controllers and estimators that run on them. Before Clemson I spent two years in
-E&E product development at Tata Motors.
+## Srujan Kulkarni
 
-I'm looking for full-time US roles in controls, state estimation, vehicle dynamics, calibration, testing and validation.
+Master's student in Automotive Engineering at Clemson University (CU-ICAR), graduating in August 2027. My work is in vehicle dynamics,
+control and state estimation. Before Clemson I spent two years in E&E product development at Tata Motors.
 
-**[Portfolio and résumé: srujankul.github.io](https://srujankul.github.io/)**
+I am looking for full-time roles in the US in controls, state estimation, vehicle dynamics, calibration, and testing and validation.
 
-### Start here
+Portfolio and résumé: [srujankul.github.io](https://srujankul.github.io/)
 
-- **[Minimum-lap-time NMPC](https://github.com/SrujanKul/nmpc-minimum-lap-time).** I wrote a nonlinear MPC that generates its own racing line. In simulation it laps Monza in 91.2 s without leaving the track; it is not real time yet.
-- **[Plug-in hybrid supervisory control](https://github.com/SrujanKul/phev-supervisory-control).** I built the hybrid powertrain model and its supervisor. In simulation it holds a depleted battery near 23% SOC, at 42 mpg on the FTP-75.
-- **[Yaw stability control](https://github.com/SrujanKul/yaw-stability-control).** Three-person project: I worked on the CarSim–Simulink integration, the reference model and the fuzzy yaw-moment layer. In co-simulation, peak sideslip drops by about 75% in a 100 km/h sine steer.
-- **[Self-balancing wheel-legged robot](https://srujankul.github.io/#bunnybot).** I formulated and tuned the LQR balance controller. On hardware it recovers from 10° tilt disturbances.
+### Projects
 
-Tools: MATLAB/Simulink, Python, CasADi, CarSim, CANalyzer/CANoe.
+| Project | Description | Tools |
+|---|---|---|
+| [Minimum-lap-time NMPC](https://github.com/SrujanKul/nmpc-minimum-lap-time) | Nonlinear MPC that computes steering and drive force from the track geometry, without a reference line | MATLAB, Simulink, CasADi |
+| [Plug-in hybrid supervisory control](https://github.com/SrujanKul/phev-supervisory-control) | P2 hybrid powertrain model with a rule-based supervisor for engine start/stop and torque split | MATLAB, Simulink |
+| [Yaw stability control](https://github.com/SrujanKul/yaw-stability-control) | Fuzzy yaw moment control and MPC torque allocation for a four-motor SUV (team project) | Simulink, CarSim |
+| [Self-balancing wheel-legged robot](https://srujankul.github.io/#bunnybot) | LQR balance control of a two-wheeled robot with variable leg length, tested on hardware (team project) | Python, ROS, Raspberry Pi |
