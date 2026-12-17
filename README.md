@@ -3,8 +3,6 @@
 Master's student in Automotive Engineering at Clemson University (CU-ICAR), graduating in August 2027. My work is in vehicle dynamics,
 control and state estimation. Before Clemson I spent two years in E&E product development at Tata Motors.
 
-I am looking for full-time roles in the US in controls, state estimation, vehicle dynamics, calibration, and testing and validation.
-
 Portfolio and résumé: [srujankul.github.io](https://srujankul.github.io/)
 
 ### Projects
